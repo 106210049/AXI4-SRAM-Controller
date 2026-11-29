@@ -461,6 +461,9 @@
         <mxCell id="IDK0a6jEjiLPO7BDwpxs-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="{1&#39;b0, i_axlen} + 1" vertex="1">
           <mxGeometry height="20" width="100" x="110" y="50" as="geometry" />
         </mxCell>
+        <mxCell id="IDK0a6jEjiLPO7BDwpxs-108" parent="1" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="140" y="190" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
