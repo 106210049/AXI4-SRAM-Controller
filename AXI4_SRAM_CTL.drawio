@@ -145,7 +145,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="1K7CBVm1l_TQzkAvZV8D" name="axfsm">
-    <mxGraphModel dx="984" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1421" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -742,7 +742,7 @@
           <mxGeometry height="40" width="40" x="360" y="1000" as="geometry" />
         </mxCell>
         <mxCell id="aoSS_v6OEoPLpDwZX_So-6" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.logic_gate;operation=or;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="40" width="50" x="550" y="1040" as="geometry" />
+          <mxGeometry height="40" width="50" x="540" y="1040" as="geometry" />
         </mxCell>
         <mxCell id="aoSS_v6OEoPLpDwZX_So-8" edge="1" parent="1" source="aoSS_v6OEoPLpDwZX_So-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aoSS_v6OEoPLpDwZX_So-6">
           <mxGeometry relative="1" x="-0.4" as="geometry">
@@ -811,7 +811,12 @@
           <mxGeometry height="40" width="40" x="470" y="1090" as="geometry" />
         </mxCell>
         <mxCell id="aoSS_v6OEoPLpDwZX_So-25" edge="1" parent="1" source="aoSS_v6OEoPLpDwZX_So-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aoSS_v6OEoPLpDwZX_So-6">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="1110" />
+              <mxPoint x="520" y="1070" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="aoSS_v6OEoPLpDwZX_So-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.168;entryY=0.922;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;" target="aoSS_v6OEoPLpDwZX_So-23" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -839,6 +844,9 @@
         </mxCell>
         <mxCell id="aoSS_v6OEoPLpDwZX_So-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="addr_calc" vertex="1">
           <mxGeometry height="20" width="60" x="680" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="aoSS_v6OEoPLpDwZX_So-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="err_calc" vertex="1">
+          <mxGeometry height="20" width="60" x="570" y="1060" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
