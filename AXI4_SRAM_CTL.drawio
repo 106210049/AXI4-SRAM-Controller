@@ -984,7 +984,7 @@
         <mxCell id="aoSS_v6OEoPLpDwZX_So-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=24;" value="&lt;b&gt;AXFSM&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="160" x="1160" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="-qi7pzyA1DzEd9xt7Hed-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+        <mxCell id="-qi7pzyA1DzEd9xt7Hed-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="m_axfsm" vertex="1">
           <mxGeometry height="160" width="120" x="360" y="1280" as="geometry" />
         </mxCell>
         <mxCell id="-qi7pzyA1DzEd9xt7Hed-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" value="">
