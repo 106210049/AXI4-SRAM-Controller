@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net" pages="3">
+<mxfile host="app.diagrams.net" pages="4">
   <diagram name="AXI_SRAM_CTL" id="o08nRn1wS5xViA-NWuxR">
-    <mxGraphModel dx="2046" dy="1106" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1705" dy="922" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -114,8 +114,8 @@
         <mxCell id="0_hG2LzUc3-cgE5HctTX-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontStyle=1" value="&lt;span&gt;B: bid/bresp&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="90" x="265" y="650" as="geometry" />
         </mxCell>
-        <mxCell id="0_hG2LzUc3-cgE5HctTX-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontStyle=1" value="&lt;span&gt;R: rid/rdata/rlast&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="120" x="250" y="530" as="geometry" />
+        <mxCell id="0_hG2LzUc3-cgE5HctTX-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontStyle=1" value="&lt;span&gt;R: rid/rdata/rlast/rresp&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="250" y="530" as="geometry" />
         </mxCell>
         <mxCell id="0_hG2LzUc3-cgE5HctTX-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontStyle=1" value="&lt;span&gt;addr, id, last, err&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="120" x="360" y="170" as="geometry" />
@@ -1067,6 +1067,14 @@
         <mxCell id="DvuyvOjZnmWcc5wrnRDX-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="o_data" vertex="1">
           <mxGeometry height="20" width="40" x="520" y="60" as="geometry" />
         </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="aBcvseGdzj2hu_b3-Wzw" name="arbiter">
+    <mxGraphModel dx="2046" dy="1106" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
       </root>
     </mxGraphModel>
   </diagram>
