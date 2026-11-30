@@ -981,6 +981,9 @@
         <mxCell id="aoSS_v6OEoPLpDwZX_So-70" parent="aoSS_v6OEoPLpDwZX_So-76" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="!handshake" vertex="1">
           <mxGeometry height="20" width="70" x="135" as="geometry" />
         </mxCell>
+        <mxCell id="aoSS_v6OEoPLpDwZX_So-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=19;" value="&lt;b&gt;AXFSM&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="1160" y="90" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
