@@ -145,7 +145,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="1K7CBVm1l_TQzkAvZV8D" name="axfsm">
-    <mxGraphModel dx="682" dy="369" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2965" dy="1603" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1073,12 +1073,6 @@
         </mxCell>
         <mxCell id="-qi7pzyA1DzEd9xt7Hed-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="o_id" vertex="1">
           <mxGeometry height="20" width="30" x="520" y="1320" as="geometry" />
-        </mxCell>
-        <mxCell id="-qi7pzyA1DzEd9xt7Hed-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="830" y="1400" as="sourcePoint" />
-            <mxPoint x="870" y="1400" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="-qi7pzyA1DzEd9xt7Hed-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
