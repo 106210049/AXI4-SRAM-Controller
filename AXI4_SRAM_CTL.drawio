@@ -1058,6 +1058,15 @@
         <mxCell id="DvuyvOjZnmWcc5wrnRDX-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="i_data" vertex="1">
           <mxGeometry height="20" width="40" x="160" y="210" as="geometry" />
         </mxCell>
+        <mxCell id="DvuyvOjZnmWcc5wrnRDX-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="o_empty" vertex="1">
+          <mxGeometry height="20" width="50" x="440" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="DvuyvOjZnmWcc5wrnRDX-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="o_full" vertex="1">
+          <mxGeometry height="20" width="40" x="440" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="DvuyvOjZnmWcc5wrnRDX-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="o_data" vertex="1">
+          <mxGeometry height="20" width="40" x="440" y="220" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
