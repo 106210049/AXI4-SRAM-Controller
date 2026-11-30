@@ -145,7 +145,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="1K7CBVm1l_TQzkAvZV8D" name="axfsm">
-    <mxGraphModel dx="568" dy="307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="682" dy="369" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -984,7 +984,7 @@
         <mxCell id="aoSS_v6OEoPLpDwZX_So-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=24;" value="&lt;b&gt;AXFSM&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="160" x="1160" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="-qi7pzyA1DzEd9xt7Hed-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="m_axfsm" vertex="1">
+        <mxCell id="-qi7pzyA1DzEd9xt7Hed-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" value="m_axfsm" vertex="1">
           <mxGeometry height="160" width="120" x="360" y="1280" as="geometry" />
         </mxCell>
         <mxCell id="-qi7pzyA1DzEd9xt7Hed-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" value="">
@@ -1114,11 +1114,11 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Qkow9MiI1xj3CBMp0we6" name="fifo">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1183" dy="639" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="DvuyvOjZnmWcc5wrnRDX-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;FIFO&lt;/font&gt;" vertex="1">
+        <mxCell id="DvuyvOjZnmWcc5wrnRDX-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=14;" value="m_fifo" vertex="1">
           <mxGeometry height="120" width="160" x="320" y="40" as="geometry" />
         </mxCell>
         <mxCell id="DvuyvOjZnmWcc5wrnRDX-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" value="">
