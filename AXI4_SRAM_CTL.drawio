@@ -1248,10 +1248,10 @@
           <mxGeometry height="20" width="80" x="420" y="310" as="geometry" />
         </mxCell>
         <mxCell id="WGVtUuvSqdE29TRjxctw-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="read pending" vertex="1">
-          <mxGeometry height="30" width="80" x="240" y="290" as="geometry" />
+          <mxGeometry height="30" width="80" x="240" y="360" as="geometry" />
         </mxCell>
         <mxCell id="WGVtUuvSqdE29TRjxctw-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="issue + bank_sel" vertex="1">
-          <mxGeometry height="30" width="80" x="240" y="410" as="geometry" />
+          <mxGeometry height="30" width="80" x="240" y="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
