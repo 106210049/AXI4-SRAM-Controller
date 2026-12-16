@@ -1590,7 +1590,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Sxz0Q_erqRCsKRybjNx-" name="sram_fifopack">
-    <mxGraphModel dx="442" dy="639" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="531" dy="767" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1689,6 +1689,21 @@
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 bit" vertex="1">
           <mxGeometry height="30" width="30" x="325" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="AWFIFO" vertex="1">
+          <mxGeometry height="40" width="80" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="WFIFO" vertex="1">
+          <mxGeometry height="40" width="80" x="120" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ARFIFO" vertex="1">
+          <mxGeometry height="40" width="80" x="120" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="RFIFO" vertex="1">
+          <mxGeometry height="40" width="80" x="120" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BFIFO" vertex="1">
+          <mxGeometry height="40" width="80" x="120" y="440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
