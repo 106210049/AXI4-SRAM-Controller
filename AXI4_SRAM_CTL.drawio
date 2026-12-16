@@ -145,7 +145,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="1K7CBVm1l_TQzkAvZV8D" name="axfsm">
-    <mxGraphModel dx="1615" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="676" dy="384" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -455,12 +455,6 @@
           <mxGeometry height="20" width="20" x="480" y="320" as="geometry" />
         </mxCell>
         <mxCell id="IDK0a6jEjiLPO7BDwpxs-120" edge="1" parent="1" source="IDK0a6jEjiLPO7BDwpxs-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.808;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IDK0a6jEjiLPO7BDwpxs-114">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="IDK0a6jEjiLPO7BDwpxs-121" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="20" width="20" x="480" y="283" as="geometry" />
-        </mxCell>
-        <mxCell id="IDK0a6jEjiLPO7BDwpxs-122" edge="1" parent="1" source="IDK0a6jEjiLPO7BDwpxs-121" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IDK0a6jEjiLPO7BDwpxs-114">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IDK0a6jEjiLPO7BDwpxs-124" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="beat_fire" vertex="1">
@@ -1140,8 +1134,10 @@
         <mxCell id="6W3-8qr-vZOZipBHdPWQ-1" parent="1" style="shape=or;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
           <mxGeometry height="40" width="20" x="405" y="273" as="geometry" />
         </mxCell>
-        <mxCell id="6W3-8qr-vZOZipBHdPWQ-2" edge="1" parent="1" source="6W3-8qr-vZOZipBHdPWQ-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IDK0a6jEjiLPO7BDwpxs-121">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="6W3-8qr-vZOZipBHdPWQ-2" edge="1" parent="1" source="6W3-8qr-vZOZipBHdPWQ-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IDK0a6jEjiLPO7BDwpxs-114">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="293" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
