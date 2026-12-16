@@ -449,7 +449,7 @@
           <mxGeometry height="20" width="40" x="420" y="330" as="geometry" />
         </mxCell>
         <mxCell id="IDK0a6jEjiLPO7BDwpxs-117" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="cnt_addr_done" vertex="1">
-          <mxGeometry height="20" width="90" x="430" y="297.5" as="geometry" />
+          <mxGeometry height="10" width="90" x="425" y="300" as="geometry" />
         </mxCell>
         <mxCell id="IDK0a6jEjiLPO7BDwpxs-118" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="20" width="20" x="480" y="320" as="geometry" />
