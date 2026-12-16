@@ -1590,7 +1590,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Sxz0Q_erqRCsKRybjNx-" name="sram_fifopack">
-    <mxGraphModel dx="764" dy="1105" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="442" dy="639" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1648,16 +1648,16 @@
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
           <mxGeometry height="30" width="30" x="283" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_ID_WD" vertex="1">
           <mxGeometry height="30" width="80" x="320" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 bit" vertex="1">
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_ADDR_WD" vertex="1">
           <mxGeometry height="30" width="240" x="400" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_STRB_WD" vertex="1">
           <mxGeometry height="30" width="80" x="240" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 bit" vertex="1">
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_DATA_WD" vertex="1">
           <mxGeometry height="30" width="240" x="320" y="170" as="geometry" />
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
@@ -1669,17 +1669,11 @@
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
           <mxGeometry height="30" width="80" x="320" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 bit" vertex="1">
-          <mxGeometry height="30" width="240" x="400" y="250" as="geometry" />
-        </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
           <mxGeometry height="30" width="80" x="240" y="330" as="geometry" />
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 bit" vertex="1">
           <mxGeometry height="30" width="30" x="325" y="330" as="geometry" />
-        </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 bit" vertex="1">
-          <mxGeometry height="30" width="240" x="360" y="330" as="geometry" />
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
           <mxGeometry height="30" width="30" x="605" y="330" as="geometry" />
@@ -1704,6 +1698,12 @@
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BFIFO" vertex="1">
           <mxGeometry height="40" width="80" x="160" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_ADDR_WD" vertex="1">
+          <mxGeometry height="30" width="240" x="400" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_DATA_WD" vertex="1">
+          <mxGeometry height="30" width="240" x="360" y="330" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
