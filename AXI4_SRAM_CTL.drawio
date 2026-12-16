@@ -1590,7 +1590,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Sxz0Q_erqRCsKRybjNx-" name="sram_fifopack">
-    <mxGraphModel dx="531" dy="767" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="367" dy="531" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1635,6 +1635,12 @@
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="last" vertex="1">
           <mxGeometry height="40" width="40" x="600" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="id" vertex="1">
+          <mxGeometry height="40" width="80" x="240" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="resp" vertex="1">
+          <mxGeometry height="40" width="40" x="320" y="440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
