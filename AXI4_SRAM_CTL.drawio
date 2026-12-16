@@ -1675,7 +1675,7 @@
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
           <mxGeometry height="30" width="80" x="240" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 bit" vertex="1">
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
           <mxGeometry height="30" width="30" x="325" y="330" as="geometry" />
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="32 bit" vertex="1">
