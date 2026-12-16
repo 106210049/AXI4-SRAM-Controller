@@ -1642,6 +1642,15 @@
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="resp" vertex="1">
           <mxGeometry height="40" width="40" x="320" y="440" as="geometry" />
         </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
+          <mxGeometry height="30" width="30" x="245" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
+          <mxGeometry height="30" width="30" x="283" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
+          <mxGeometry height="30" width="80" x="320" y="90" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
