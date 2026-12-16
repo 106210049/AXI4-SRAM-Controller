@@ -1666,20 +1666,11 @@
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
           <mxGeometry height="30" width="30" x="283" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
-          <mxGeometry height="30" width="80" x="320" y="250" as="geometry" />
-        </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
-          <mxGeometry height="30" width="80" x="240" y="330" as="geometry" />
-        </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 bit" vertex="1">
           <mxGeometry height="30" width="30" x="325" y="330" as="geometry" />
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 bit" vertex="1">
           <mxGeometry height="30" width="30" x="605" y="330" as="geometry" />
-        </mxCell>
-        <mxCell id="5n7OBcpf6zIRPKqNqBxo-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4 bit" vertex="1">
-          <mxGeometry height="30" width="80" x="240" y="410" as="geometry" />
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 bit" vertex="1">
           <mxGeometry height="30" width="30" x="325" y="410" as="geometry" />
@@ -1704,6 +1695,15 @@
         </mxCell>
         <mxCell id="5n7OBcpf6zIRPKqNqBxo-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_DATA_WD" vertex="1">
           <mxGeometry height="30" width="240" x="360" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_ID_WD" vertex="1">
+          <mxGeometry height="30" width="80" x="320" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_ID_WD" vertex="1">
+          <mxGeometry height="30" width="80" x="240" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="5n7OBcpf6zIRPKqNqBxo-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA_ID_WD" vertex="1">
+          <mxGeometry height="30" width="80" x="240" y="410" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
