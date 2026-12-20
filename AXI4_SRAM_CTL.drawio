@@ -1733,7 +1733,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="aKa1wIZUxFjrlsJC8eRV" name="sram_fanout">
-    <mxGraphModel dx="1156" dy="442" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1217" dy="531" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2194,7 +2194,7 @@
           <mxGeometry height="20" width="70" x="-150" y="140" as="geometry" />
         </mxCell>
         <mxCell id="QkcaEOc1V85AVknu7DFL-101" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
-          <mxGeometry height="20" width="20" x="150" y="330" as="geometry" />
+          <mxGeometry height="20" width="20" x="280" y="220" as="geometry" />
         </mxCell>
         <mxCell id="QkcaEOc1V85AVknu7DFL-102" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.logic_gate;operation=and;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="80" width="60" x="-80" y="80" as="geometry" />
@@ -2234,6 +2234,15 @@
               <mxPoint x="-140" y="100" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="20" width="20" x="280" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-113" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0" vertex="1">
+          <mxGeometry height="20" width="20" x="280" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0" vertex="1">
+          <mxGeometry height="20" width="20" x="280" y="280" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
