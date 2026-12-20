@@ -1733,7 +1733,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="aKa1wIZUxFjrlsJC8eRV" name="sram_fanout">
-    <mxGraphModel dx="1487" dy="921" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1381" dy="767" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2207,6 +2207,9 @@
         </mxCell>
         <mxCell id="QkcaEOc1V85AVknu7DFL-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="rmw_merged_data" vertex="1">
           <mxGeometry height="20" width="110" x="840" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-100" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="partial_write" vertex="1">
+          <mxGeometry height="20" width="70" x="-60" y="140" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
