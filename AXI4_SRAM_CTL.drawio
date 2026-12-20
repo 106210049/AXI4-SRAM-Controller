@@ -1733,7 +1733,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="aKa1wIZUxFjrlsJC8eRV" name="sram_fanout">
-    <mxGraphModel dx="306" dy="442" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1156" dy="442" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1883,7 +1883,7 @@
           <mxGeometry height="20" width="100" x="160" y="430" as="geometry" />
         </mxCell>
         <mxCell id="QkcaEOc1V85AVknu7DFL-16" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="85" width="40" x="40" y="120" as="geometry" />
+          <mxGeometry height="85" width="40" x="40" y="80" as="geometry" />
         </mxCell>
         <mxCell id="QkcaEOc1V85AVknu7DFL-17" parent="QkcaEOc1V85AVknu7DFL-16" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;FF&lt;/b&gt;" vertex="1">
           <mxGeometry height="80" width="40" as="geometry" />
@@ -1935,6 +1935,36 @@
         </mxCell>
         <mxCell id="QkcaEOc1V85AVknu7DFL-33" parent="QkcaEOc1V85AVknu7DFL-28" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;&lt;b&gt;Q&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="20" width="10" x="30" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="230" as="sourcePoint" />
+            <mxPoint x="40" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="390" as="sourcePoint" />
+            <mxPoint x="40" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="265" as="sourcePoint" />
+            <mxPoint x="40" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="135" as="sourcePoint" />
+            <mxPoint x="40" y="135" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="425" as="sourcePoint" />
+            <mxPoint x="40" y="425" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
