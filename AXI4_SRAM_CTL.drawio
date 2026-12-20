@@ -2205,6 +2205,9 @@
             <mxPoint x="10" y="575" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="QkcaEOc1V85AVknu7DFL-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="rmw_merged_data" vertex="1">
+          <mxGeometry height="20" width="110" x="840" y="240" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
